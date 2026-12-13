@@ -1,0 +1,80 @@
+/* ----------------------------------------
+   Admin: Swatch Preview Column
+   ---------------------------------------- */
+:root {
+  --trx-wcext-swatch-preview-color-size: 28px;
+  --trx-wcext-swatch-preview-image-size: 40px;
+}
+
+.trx-wcext-swatch-preview-color {
+  display: inline-block;
+  width: var(--trx-wcext-swatch-preview-color-size);
+  height: var(--trx-wcext-swatch-preview-color-size);
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  vertical-align: middle;
+}
+
+.trx-wcext-swatch-preview-image {
+  display: inline-block;
+  width: var(--trx-wcext-swatch-preview-image-size);
+  height: var(--trx-wcext-swatch-preview-image-size);
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  vertical-align: middle;
+}
+
+.trx-wcext-swatch-preview-button {
+  display: inline-block;
+  padding: 3px 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 12px;
+  line-height: 1.4;
+  background: #f7f7f7;
+  color: #333;
+  vertical-align: middle;
+}
+
+/* Preview column width */
+.column-trx_wcext_swatch_preview {
+  width: 60px;
+  text-align: center;
+}
+
+/* ----------------------------------------
+   Admin: Term Form Fields
+   ---------------------------------------- */
+.trx-wcext-swatch-image-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.trx-wcext-swatch-image-preview {
+  width: 60px;
+  height: 60px;
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.trx-wcext-swatch-image-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+/* Color picker alignment fix */
+.trx-wcext-swatch-field-color .wp-picker-container {
+  display: inline-block;
+}
+
+/*# sourceMappingURL=swatches-admin.css.map */

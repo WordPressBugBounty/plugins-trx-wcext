@@ -1,0 +1,225 @@
+<wpml-config>
+
+  <elementor-widgets>
+
+    <widget name="trx-wcext-cart">
+      <fields>
+        <field type="Cart: Template" editor_type="LINE">empty_cart_template</field>
+      </fields>
+    </widget>
+
+
+    <widget name="trx-wcext-checkout">
+      <fields>
+        <field type="Checkout: Returning Customer Title" editor_type="LINE">returning_customer_section_title</field>
+        <field type="Checkout: Returning Customer Link Text" editor_type="LINE">returning_customer_link_text</field>
+        <field type="Checkout: Create Account Title" editor_type="LINE">create_account_text</field>
+        <field type="Checkout: Billing Details Title" editor_type="LINE">billing_details_section_title</field>
+        <field type="Checkout: Shipping Details Title" editor_type="LINE">shipping_details_section_title</field>
+        <field type="Checkout: Additional Info Title" editor_type="LINE">additional_information_section_title</field>
+        <field type="Checkout: Order Summary Title" editor_type="LINE">order_summary_section_title</field>
+        <field type="Checkout: Coupon Section Title" editor_type="LINE">coupon_section_title_text</field>
+        <field type="Checkout: Coupon Section Link Text" editor_type="LINE">coupon_section_title_link_text</field>
+        <field type="Checkout: Terms Text" editor_type="LINE">terms_conditions_message_text</field>
+        <field type="Checkout: Terms Link Text" editor_type="LINE">terms_conditions_link_text</field>
+      </fields>
+      <fields-in-item items_of="billing_details_form_fields">
+        <field type="Checkout: Billing Form Label" editor_type="LINE">label</field>
+        <field type="Checkout: Billing Form Placeholder" editor_type="LINE">placeholder</field>
+      </fields-in-item>
+      <fields-in-item items_of="shipping_details_form_fields">
+        <field type="Checkout: Shipping Form Label" editor_type="LINE">label</field>
+        <field type="Checkout: Shipping Form Placeholder" editor_type="LINE">placeholder</field>
+      </fields-in-item>
+      <fields-in-item items_of="additional_information_form_fields">
+        <field type="Checkout: Additional Form Label" editor_type="LINE">label</field>
+        <field type="Checkout: Additional Form Placeholder" editor_type="LINE">placeholder</field>
+      </fields-in-item>
+    </widget>
+
+
+    <widget name="trx-wcext-my-account">
+      <fields>
+        <field type="My Account: Title" editor_type="LINE">title_text</field>
+      </fields>
+      <fields-in-item items_of="nav_tabs">
+        <field type="My Account: Tab Title" editor_type="LINE">tab_label</field>
+        <field type="My Account: Welcome Message" editor_type="AREA">tab_welcome_message</field>
+      </fields-in-item>
+    </widget>
+
+    <widget name="trx-wcext-product-active-filters">
+      <fields>
+        <field type="Active Filters: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Active Filters: Clear All Label" editor_type="LINE">clear_all_label</field>
+      </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-breadcrumbs">
+      <fields>
+        <field type="Breadcrumbs: Separator" editor_type="LINE">separator</field>
+      </fields>
+    </widget>
+
+
+
+    <widget name="trx-wcext-product-filter-attribute">
+      <fields>
+        <field type="Filter Attribute: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Filter Attribute: Custom Terms" editor_type="LINE">custom_terms</field>
+	  </fields>
+    </widget>
+
+
+    <widget name="trx-wcext-product-filter-brand">
+      <fields>
+        <field type="Filter Brand: Widget Title" editor_type="LINE">widget_title</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-filter-button">
+      <fields>
+        <field type="Filter Button: Button Text" editor_type="LINE">button_text</field>
+        <field type="Filter Button: Container Selector" editor_type="LINE">container_id</field>
+        <field type="Filter Button: Show Results Text" editor_type="LINE">show_results_text</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-filter-category">
+      <fields>
+        <field type="Filter Category: Widget Title" editor_type="LINE">widget_title</field>
+	  </fields>
+      <fields-in-item items_of="custom_links_list">
+        <field type="Filter Category: Image" editor_type="LINK" key_of="link_image">url</field>
+        <field type="Filter Category: Title" editor_type="LINE">link_title</field>
+        <field type="Filter Category: Link" editor_type="LINK" key_of="link_url">url</field>
+      </fields-in-item>
+    </widget>
+
+    <widget name="trx-wcext-product-filter-price">
+      <fields>
+        <field type="Filter Price: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Filter Price: Currency Position" editor_type="LINE">currency_position</field>
+        <field type="Filter Price: Currency Symbol" editor_type="LINE">currency_symbol</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-filter-rating">
+      <fields>
+        <field type="Filter Rating: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Filter Rating: Label Text" editor_type="LINE">label_text</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-filter-stock">
+      <fields>
+        <field type="Filter Stock: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Filter Stock: Label 'On Sale'" editor_type="LINE">on_sale_label</field>
+        <field type="Filter Stock: Label 'In Stock'" editor_type="LINE">in_stock_label</field>
+        <field type="Filter Stock: Label 'On Backorder'" editor_type="LINE">on_backorder_label</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-filter-tag">
+      <fields>
+        <field type="Filter Tag: Widget Title" editor_type="LINE">widget_title</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-grid">
+      <fields>
+        <field type="Product Grid: Heading Text" editor_type="LINE">heading_text</field>
+        <field type="Product Grid: Excerpt Length" editor_type="LINE">brief_excerpt_length</field>
+        <field type="Product Grid: 'Quick View' Button" editor_type="LINE">qv_text</field>
+        <field type="Product Grid: 'Buy Now' Button" editor_type="LINE">cta_buy_now_label</field>
+        <field type="Product Grid: 'Read More' Button" editor_type="LINE">cta_read_more_label</field>
+        <field type="Product Grid: Product IDs" editor_type="LINE">ids</field>
+        <field type="Product Grid: Empty Results Message" editor_type="LINE">empty_products_msg</field>
+        <field type="Product Grid: 'Load More' Text" editor_type="LINE">pagination_load_more_text</field>
+        <field type="Product Grid: 'Loading...' Text" editor_type="LINE">pagination_loading_text</field>
+        <field type="Product Grid: 'Prev Page' Text" editor_type="LINE">prev_string</field>
+        <field type="Product Grid: 'Next Page' Text" editor_type="LINE">next_string</field>
+        <field type="Product Grid: 'Sale' Text" editor_type="LINE">sale_string</field>
+        <field type="Product Grid: 'Sale' Prefix" editor_type="LINE">sale_prefix</field>
+        <field type="Product Grid: 'Featured' Text" editor_type="LINE">featured_string</field>
+        <field type="Product Grid: 'Sold Out' Text" editor_type="LINE">sold_out_string</field>
+	  </fields>
+      <fields-in-item items_of="product_structure">
+        <field type="Product Grid: Values Separator" editor_type="LINE">swatches_value_separator</field>
+        <field type="Product Grid: Attributes Separator" editor_type="LINE">swatches_attribute_separator</field>
+      </fields-in-item>
+    </widget>
+
+    <widget name="trx-wcext-product-pagination">
+      <fields>
+        <field type="Product Pagination: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Product Pagination: Product Grid ID" editor_type="LINE">product_grid_id</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-search">
+      <fields>
+        <field type="Product Search: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Product Search: Placeholder" editor_type="LINE">placeholder</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-showing">
+      <fields>
+        <field type="Product Showing: Widget Title" editor_type="LINE">widget_title</field>
+        <field type="Product Showing: Showing Text" editor_type="LINE">showing_text</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-product-sorting">
+      <fields>
+        <field type="Product Sorting: Widget Title" editor_type="LINE">widget_title</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-single-product-add-to-cart">
+      <fields>
+        <field type="SP Add to Cart: Button Text" editor_type="LINE">button_text</field>
+        <field type="SP Add to Cart: Price Mask" editor_type="LINE">price_mask</field>
+        <field type="SP Add to Cart: 'Buy Now' Text" editor_type="LINE">buy_now_text</field>
+	  </fields>
+    </widget>
+
+    <widget name="trx-wcext-single-product-tabs">
+      <fields>
+        <field type="SP Tabs: Review Popup Button Text" editor_type="LINE">review_popup_button_text</field>
+	  </fields>
+    </widget>
+
+
+    <widget name="trx-wcext-woocommerce-coupon">
+      <fields>
+        <field type="WooCommerce Coupon: Button Text" editor_type="LINE">button_text</field>
+        <field type="WooCommerce Coupon: Tooltip" editor_type="LINE">tooltip_message</field>
+	  </fields>
+    </widget>
+
+
+
+
+
+
+
+
+
+  </elementor-widgets>
+
+  <admin-texts>
+    <key name="trx_wcext_options">
+      <key name="brand_label_singular" />
+      <key name="brand_label_plural" />
+      <key name="brand_slug" />
+      <key name="brand_tab_title" />
+    </key>
+  </admin-texts>
+
+  <custom-types>
+    <custom-type translate="1">trx_wcext_template</custom-type>
+  </custom-types>
+
+</wpml-config>

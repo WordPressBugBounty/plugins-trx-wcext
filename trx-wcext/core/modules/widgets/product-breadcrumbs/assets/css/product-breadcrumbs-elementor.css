@@ -1,0 +1,19 @@
+/* Product Breadcrumbs
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-product-breadcrumbs .trx-wcext-product-breadcrumbs nav.woocommerce-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+.elementor-widget-trx-wcext-product-breadcrumbs .trx-wcext-product-breadcrumbs nav.woocommerce-breadcrumb a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.elementor-widget-trx-wcext-product-breadcrumbs .trx-wcext-product-breadcrumbs nav.woocommerce-breadcrumb .trx-wcext-breadcrumb-sep {
+  display: inline-block;
+  margin: 0 0.3em;
+}
+
+/*# sourceMappingURL=product-breadcrumbs-elementor.css.map */

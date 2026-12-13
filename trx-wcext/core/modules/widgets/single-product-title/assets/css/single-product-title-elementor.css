@@ -1,0 +1,13 @@
+/* Product Title
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-title .trx-wcext-single-product-title__heading {
+  margin: 0;
+  padding: 0;
+}
+.elementor-widget-trx-wcext-single-product-title .trx-wcext-single-product-title__heading a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/*# sourceMappingURL=single-product-title-elementor.css.map */

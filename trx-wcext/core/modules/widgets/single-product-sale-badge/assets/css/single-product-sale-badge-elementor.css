@@ -1,0 +1,7 @@
+/* Single Product Sale Badge
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-sale-badge .trx-wcext-single-product-sale-badge .onsale {
+  display: inline-block;
+  margin: 0;
+  position: static;
+}

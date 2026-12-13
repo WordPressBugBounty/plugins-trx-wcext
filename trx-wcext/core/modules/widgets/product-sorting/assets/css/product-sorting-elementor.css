@@ -1,0 +1,21 @@
+@charset "UTF-8";
+/**
+ * Product Sorting — Widget Styles
+ *
+ * @since 1.0
+ */
+/* Sorting list items — override default item hover */
+.trx-wcext-pf-sorting .trx-wcext-pf-item {
+  padding: 0.35em 0;
+}
+.trx-wcext-pf-sorting .trx-wcext-pf-item:hover {
+  opacity: 0.7;
+}
+.trx-wcext-pf-sorting .trx-wcext-pf-sorting-select {
+  padding: 0.5em 2em 0.5em 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 1em;
+}
+
+/*# sourceMappingURL=product-sorting-elementor.css.map */

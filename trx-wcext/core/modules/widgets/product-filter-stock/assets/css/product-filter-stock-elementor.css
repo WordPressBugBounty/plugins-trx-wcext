@@ -1,0 +1,46 @@
+@charset "UTF-8";
+/**
+ * Product Filter: Stock Status — Widget Styles
+ *
+ * @since 1.4.0
+ */
+.trx-wcext-pf-stock {
+  --trx-wcext-pr-switcher-width: 40px;
+  --trx-wcext-pr-switcher-height: 22px;
+}
+.trx-wcext-pf-stock .trx-wcext-pf-title {
+  margin-bottom: 15px;
+}
+.trx-wcext-pf-stock .trx-wcext-pf-switcher {
+  position: relative;
+  display: inline-block;
+  width: var(--trx-wcext-pr-switcher-width);
+  height: var(--trx-wcext-pr-switcher-height);
+  background-color: #ccc;
+  border-radius: 11px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  flex-shrink: 0;
+}
+.trx-wcext-pf-stock .trx-wcext-pf-switcher::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: calc(var(--trx-wcext-pr-switcher-height) - 4px);
+  height: calc(var(--trx-wcext-pr-switcher-height) - 4px);
+  background-color: #fff;
+  border-radius: 50%;
+  transition: transform 0.25s ease;
+}
+.trx-wcext-pf-stock .trx-wcext-pf-item.trx-wcext-pf-active .trx-wcext-pf-switcher {
+  background-color: #4caf50;
+}
+.trx-wcext-pf-stock .trx-wcext-pf-item.trx-wcext-pf-active .trx-wcext-pf-switcher::after {
+  transform: translateX(calc( var(--trx-wcext-pr-switcher-width) - var(--trx-wcext-pr-switcher-height) ));
+}
+.elementor-widget-trx-wcext-product-filter-stock:not(.trx-wcext-pf-counter-inline-yes) .trx-wcext-pf-stock .trx-wcext-pf-items:not(.trx-wcext-pf-inline-items) .trx-wcext-pf-count {
+  margin-left: auto;
+}
+
+/*# sourceMappingURL=product-filter-stock-elementor.css.map */

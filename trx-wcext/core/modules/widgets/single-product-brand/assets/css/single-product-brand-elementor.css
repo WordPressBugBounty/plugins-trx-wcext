@@ -1,0 +1,28 @@
+/* Single Product Brand
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-brand .trx-wcext-single-product-brand {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.elementor-widget-trx-wcext-single-product-brand .trx-wcext-single-product-brand .trx-wcext-single-product-brand-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  line-height: 1.2;
+}
+.elementor-widget-trx-wcext-single-product-brand .trx-wcext-single-product-brand .trx-wcext-single-product-brand-thumbnail {
+  display: block;
+  max-width: 100%;
+  width: 28px;
+  height: auto;
+  object-fit: contain;
+}
+.elementor-widget-trx-wcext-single-product-brand .trx-wcext-single-product-brand .trx-wcext-single-product-brand-name {
+  display: inline-block;
+}
+
+/*# sourceMappingURL=single-product-brand-elementor.css.map */

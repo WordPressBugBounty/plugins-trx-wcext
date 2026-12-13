@@ -1,0 +1,19 @@
+@charset "UTF-8";
+/**
+ * Product Showing — Widget Styles
+ *
+ * @since 1.2.0
+ */
+.trx-wcext-pf-showing {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1em;
+}
+
+.trx-wcext-pf-showing-text {
+  white-space: nowrap;
+}
+
+/*# sourceMappingURL=product-showing-elementor.css.map */

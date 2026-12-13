@@ -1,0 +1,15 @@
+/* Single Product Price
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-price .trx-wcext-single-product-price .price {
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: baseline;
+  gap: 0.3em;
+}
+.elementor-widget-trx-wcext-single-product-price .trx-wcext-single-product-price .price ins {
+  text-decoration: none;
+}
+
+/*# sourceMappingURL=single-product-price-elementor.css.map */

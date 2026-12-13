@@ -1,0 +1,55 @@
+@charset "UTF-8";
+/**
+ * Product Filter: Rating — Widget Styles
+ *
+ * @since 1.3.0
+ */
+.trx-wcext-pf-rating .trx-wcext-pf-title {
+  margin-bottom: 15px;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-rating-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 1.5em;
+  line-height: 1;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-star {
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.15s ease;
+  user-select: none;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-star:hover {
+  transform: scale(1.15);
+}
+.trx-wcext-pf-rating .trx-wcext-pf-star.trx-wcext-pf-star-active {
+  color: #f0ad4e;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-star.trx-wcext-pf-star-hover {
+  color: #f0ad4e;
+  opacity: 0.7;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-star.trx-wcext-pf-star-active.trx-wcext-pf-star-hover {
+  opacity: 1;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-star-empty {
+  color: #ccc;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-rating-stars:hover .trx-wcext-pf-star:not(.trx-wcext-pf-star-hover):not(.trx-wcext-pf-star-active) {
+  color: #ddd;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-rating-label {
+  font-size: 0.9em;
+}
+.trx-wcext-pf-rating .trx-wcext-pf-count {
+  margin-left: auto;
+  font-size: 0.9em;
+}
+
+/*# sourceMappingURL=product-filter-rating-elementor.css.map */

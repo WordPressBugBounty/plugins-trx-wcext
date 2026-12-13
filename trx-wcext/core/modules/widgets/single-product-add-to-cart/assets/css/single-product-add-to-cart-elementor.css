@@ -1,0 +1,124 @@
+/* Single Product Add to Cart
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .cart,
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .woocommerce-variation-add-to-cart {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .quantity .qty {
+  text-align: center;
+  padding: 1em 0;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .quantity,
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .quantity span,
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .quantity .qty {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .single_add_to_cart_button,
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .trx-wcext-buy-now-button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations {
+  width: 100%;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations td, .elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations th {
+  padding: 0.5em 0;
+  text-align: left;
+  background-color: transparent;
+  color: inherit;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations td.value {
+  padding-right: 3.5em;
+  position: relative;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations td.value a.reset_variations {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-top: 0;
+  display: inline-block;
+  vertical-align: top;
+  visibility: hidden;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations td.value .trx-wcext-size-guide-button.trx-wcext-size-guide-button-pos-aligned + a.reset_variations {
+  top: 100%;
+  transform: translateY(0);
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations label {
+  font-weight: 600;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .variations select {
+  width: 100%;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .woocommerce-variation-availability:empty {
+  display: none;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-hide-stock-availability-yes .woocommerce-variation-availability,
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-hide-stock-availability-yes p.stock {
+  display: none;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .woocommerce-variation-price {
+  margin-bottom: 1em;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .woocommerce-variation-price .price {
+  padding-bottom: 0;
+  margin: 0;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-variations-labels-as-block .trx-wcext-single-product-add-to-cart .variations {
+  display: block;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-variations-labels-as-block .trx-wcext-single-product-add-to-cart .variations tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-variations-labels-as-block .trx-wcext-single-product-add-to-cart .variations tr {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-variations-labels-as-block .trx-wcext-single-product-add-to-cart .variations th.label,
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-variations-labels-as-block .trx-wcext-single-product-add-to-cart .variations td.value {
+  display: block;
+  width: 100%;
+  padding: 0;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-variations-labels-as-block .trx-wcext-single-product-add-to-cart .variations th.label select,
+.elementor-widget-trx-wcext-single-product-add-to-cart.trx-wcext-variations-labels-as-block .trx-wcext-single-product-add-to-cart .variations td.value select {
+  width: auto;
+  max-width: 100%;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .trx-wcext-size-guide-button {
+  color: #333;
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .trx-wcext-size-guide-button:hover, .elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .trx-wcext-size-guide-button:focus {
+  color: #000;
+  background-color: transparent;
+  border: none;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .trx-wcext-size-guide-button:hover svg, .elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart .trx-wcext-size-guide-button:focus svg {
+  fill: #000;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart.trx-wcext-single-product-add-to-cart-sg-pos-inline .variations td.value, .elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart.trx-wcext-single-product-add-to-cart-sg-pos-aligned .variations td.value {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart.trx-wcext-single-product-add-to-cart-sg-pos-aligned .variations td.value .trx-wcext-size-guide-button {
+  margin-left: auto;
+}
+.elementor-widget-trx-wcext-single-product-add-to-cart .trx-wcext-single-product-add-to-cart.trx-wcext-single-product-add-to-cart-sg-pos-block .variations td.value .trx-wcext-size-guide-button {
+  margin-top: 8px;
+  margin-left: 0;
+}
+
+/*# sourceMappingURL=single-product-add-to-cart-elementor.css.map */

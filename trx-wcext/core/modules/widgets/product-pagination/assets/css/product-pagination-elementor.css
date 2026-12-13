@@ -1,0 +1,21 @@
+@charset "UTF-8";
+/**
+ * Product Pagination — Widget Styles
+ *
+ * Container styles only. Pagination content styles (page numbers, load more,
+ * loading indicators) are defined in the Product Grid widget SCSS.
+ *
+ * @since 1.1.0
+ */
+.trx-wcext-pf-pagination {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 1em;
+}
+
+.trx-wcext-pf-pagination-nav {
+  width: 100%;
+}
+
+/*# sourceMappingURL=product-pagination-elementor.css.map */

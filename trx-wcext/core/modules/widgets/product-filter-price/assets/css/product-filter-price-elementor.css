@@ -1,0 +1,147 @@
+@charset "UTF-8";
+/**
+ * Product Filter: Price — Widget Styles
+ *
+ * @since 1.0
+ */
+.trx-wcext-pf-price .trx-wcext-pf-title {
+  margin-bottom: 15px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-slider {
+  padding: 10px 9px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-slider + .trx-wcext-pf-price-controls {
+  margin-top: 15px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-controls + .trx-wcext-pf-price-slider {
+  margin-top: 15px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-track {
+  position: relative;
+  width: 100%;
+  height: 4px;
+  background: #e0e0e0;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-track + .trx-wcext-pf-price-labels {
+  margin-top: 10px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-labels + .trx-wcext-pf-price-track {
+  margin-top: 10px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-range {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background: currentColor;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-handle {
+  position: absolute;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  cursor: grab;
+  z-index: 2;
+  transition: box-shadow 0.3s ease;
+  touch-action: none;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-handle:hover {
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.1);
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-handle:active {
+  cursor: grabbing;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-handle-max {
+  z-index: 3;
+}
+.trx-wcext-pf-price.trx-wcext-pf-price-dragging .trx-wcext-pf-price-handle {
+  transition: none;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  margin-top: 0;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-input {
+  width: 100%;
+  flex-shrink: 1;
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 14px;
+  text-align: center;
+  -moz-appearance: textfield;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-input::-webkit-outer-spin-button, .trx-wcext-pf-price .trx-wcext-pf-price-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-input:focus {
+  outline: none;
+  border-color: currentColor;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-label {
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-field {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-basis: 50%;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-currency {
+  font-size: 14px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-field-currency-before .trx-wcext-pf-price-currency {
+  margin-right: 4px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-field-currency-after .trx-wcext-pf-price-currency {
+  margin-left: 4px;
+}
+.trx-wcext-pf-price .trx-wcext-pf-price-separator {
+  font-size: 14px;
+}
+
+.trx-wcext-pf-price-currency-inside-yes .trx-wcext-pf-price-field {
+  position: relative;
+}
+.trx-wcext-pf-price-currency-inside-yes .trx-wcext-pf-price-currency {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  pointer-events: none;
+  margin: 0;
+}
+.trx-wcext-pf-price-currency-inside-yes .trx-wcext-pf-price-field-currency-before .trx-wcext-pf-price-currency {
+  left: 6px;
+  margin-top: -2px;
+}
+.trx-wcext-pf-price-currency-inside-yes .trx-wcext-pf-price-field-currency-after .trx-wcext-pf-price-currency {
+  right: 6px;
+  margin-top: -2px;
+}
+
+/*# sourceMappingURL=product-filter-price-elementor.css.map */

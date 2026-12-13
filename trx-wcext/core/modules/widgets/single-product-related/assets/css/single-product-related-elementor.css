@@ -1,0 +1,33 @@
+/* Single Product Related
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related:empty {
+  display: none;
+}
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related .related.products {
+  margin: 0;
+}
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related .related.products > h2 {
+  margin-top: 0;
+}
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related ul.products {
+  display: flex;
+  flex-wrap: nowrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related ul.products:before, .elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related ul.products:after {
+  display: none;
+}
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related ul.products li.product {
+  box-sizing: border-box;
+}
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related ul.products li.product img {
+  width: 100%;
+  height: auto;
+}
+.elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related ul.products li.product .price del, .elementor-widget-trx-wcext-single-product-related .trx-wcext-single-product-related ul.products li.product .price ins {
+  font-family: inherit;
+}
+
+/*# sourceMappingURL=single-product-related-elementor.css.map */

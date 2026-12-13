@@ -1,0 +1,92 @@
+@charset "UTF-8";
+/**
+ * Product Filter: Attribute — Widget Styles
+ *
+ * @since 1.0
+ */
+.trx-wcext-pf-attribute .trx-wcext-pf-title {
+  margin-bottom: 15px;
+}
+.trx-wcext-pf-attribute .trx-wcext-pf-swatch {
+  flex-shrink: 0;
+}
+
+.trx-wcext-pf-swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.trx-wcext-pf-swatch-inner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.trx-wcext-pf-active .trx-wcext-pf-swatch {
+  border-color: currentColor;
+}
+
+.trx-wcext-pf-swatch-color {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+.trx-wcext-pf-swatch-color .trx-wcext-pf-swatch-inner {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.trx-wcext-pf-swatch-image {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.trx-wcext-pf-swatch-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.trx-wcext-pf-swatch-button {
+  padding: 0.3em;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 0.9em;
+  line-height: 1.2;
+  width: auto;
+  height: auto;
+}
+.trx-wcext-pf-active .trx-wcext-pf-swatch-button {
+  border-color: currentColor;
+}
+.trx-wcext-pf-swatch-button + .trx-wcext-pf-item-label {
+  visibility: hidden;
+}
+.trx-wcext-pf-swatch-button + .trx-wcext-pf-inline-label {
+  display: none;
+}
+
+.trx-wcext-pf-swatch-circle {
+  border-radius: 50%;
+}
+
+.trx-wcext-pf-swatch-square {
+  border-radius: 0;
+}
+
+.trx-wcext-pf-swatch-rounded {
+  border-radius: 4px;
+}
+
+/*# sourceMappingURL=product-filter-attribute-elementor.css.map */

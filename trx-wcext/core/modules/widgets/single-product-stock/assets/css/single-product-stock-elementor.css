@@ -1,0 +1,11 @@
+/* Single Product Stock
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-stock .trx-wcext-single-product-stock .stock {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0;
+  padding: 0;
+}
+
+/*# sourceMappingURL=single-product-stock-elementor.css.map */

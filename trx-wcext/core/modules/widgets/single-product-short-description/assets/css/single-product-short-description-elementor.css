@@ -1,0 +1,11 @@
+/* Single Product Short Description
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-short-description .trx-wcext-single-product-short-description .woocommerce-product-details__short-description > *:last-child {
+  margin-bottom: 0;
+}
+.elementor-widget-trx-wcext-single-product-short-description .trx-wcext-single-product-short-description .woocommerce-product-details__short-description a {
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+/*# sourceMappingURL=single-product-short-description-elementor.css.map */

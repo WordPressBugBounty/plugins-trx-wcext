@@ -1,0 +1,24 @@
+/* Single Product Meta
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-meta .trx-wcext-single-product-meta .product_meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+}
+.elementor-widget-trx-wcext-single-product-meta .trx-wcext-single-product-meta .product_meta > span {
+  display: block;
+}
+.elementor-widget-trx-wcext-single-product-meta .trx-wcext-single-product-meta .product_meta .detail-label, .elementor-widget-trx-wcext-single-product-meta .trx-wcext-single-product-meta .product_meta .sep {
+  margin-right: 0.3em;
+}
+.elementor-widget-trx-wcext-single-product-meta .trx-wcext-single-product-meta .product_meta .detail-label {
+  font-weight: 700;
+}
+.elementor-widget-trx-wcext-single-product-meta .trx-wcext-single-product-meta .product_meta a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/*# sourceMappingURL=single-product-meta-elementor.css.map */

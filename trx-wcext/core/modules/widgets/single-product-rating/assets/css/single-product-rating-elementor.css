@@ -1,0 +1,24 @@
+/* Single Product Rating
+--------------------------------------------------------------- */
+.elementor-widget-trx-wcext-single-product-rating .trx-wcext-single-product-rating .woocommerce-product-rating {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.elementor-widget-trx-wcext-single-product-rating .trx-wcext-single-product-rating .woocommerce-product-rating:before {
+  content: none !important;
+  display: none !important;
+}
+.elementor-widget-trx-wcext-single-product-rating .trx-wcext-single-product-rating .star-rating {
+  margin: 0;
+}
+.elementor-widget-trx-wcext-single-product-rating .trx-wcext-single-product-rating .woocommerce-review-link {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/*# sourceMappingURL=single-product-rating-elementor.css.map */

@@ -1,0 +1,297 @@
+@charset "UTF-8";
+/**
+ * WooExt Templates — admin styles (post edit meta-box, list-table Type tabs, "Add New" popup).
+ *
+ * SCSS source only. The compiled .css / .css.map are produced by the external watcher —
+ * do not hand-edit them.
+ *
+ * @since 1.0
+ */
+/* Utility: JS-driven visibility toggle for type-conditional meta-box fields. */
+.trx-wcext-wt-hidden {
+  display: none !important;
+}
+
+/* "Template Settings" meta-box fields. */
+.trx-wcext-wt-field {
+  margin: 0 0 12px;
+}
+.trx-wcext-wt-field > label {
+  display: inline-block;
+  margin-bottom: 4px;
+}
+.trx-wcext-wt-field .description {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* "Add New" popup. */
+body.trx-wcext-wt-modal-open {
+  overflow: hidden;
+}
+
+.trx-wcext-wt-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.trx-wcext-wt-modal[hidden] {
+  display: none;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-dialog {
+  position: relative;
+  width: 720px;
+  max-width: calc(100% - 40px);
+  max-height: calc(100vh - 80px);
+  margin: 40px 0;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-header,
+.trx-wcext-wt-modal .trx-wcext-wt-modal-footer {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-header {
+  justify-content: space-between;
+  border-bottom: 1px solid #dcdcde;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-close {
+  border: 0;
+  background: none;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  color: #646970;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-close:hover {
+  color: #135e96;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-body {
+  padding: 20px;
+  overflow-y: auto;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-field {
+  margin: 0 0 16px;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-field > label {
+  display: block;
+  margin-bottom: 4px;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-footer {
+  justify-content: flex-end;
+  gap: 8px;
+  border-top: 1px solid #dcdcde;
+}
+.trx-wcext-wt-modal .trx-wcext-wt-modal-error {
+  margin: 0;
+  color: #d63638;
+}
+
+/* Template picker — a manual slider (no autoplay, no loop): three previews per view,
+   arrows scroll the horizontally-scrollable track to reach the rest. */
+.trx-wcext-wt-template-slider {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 6px;
+  /* Arrows. */
+  /* Scrollable track. */
+  /* When everything already fits, drop the arrows and let the row sit static. */
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-slider-arrow {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  padding: 0;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  background: #fff;
+  color: #50575e;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-slider-arrow:hover:not(:disabled) {
+  border-color: #2271b1;
+  color: #2271b1;
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-slider-arrow:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-template-track {
+  flex: 1 1 auto;
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+.trx-wcext-wt-template-slider.is-static .trx-wcext-wt-slider-arrow {
+  display: none;
+}
+.trx-wcext-wt-template-slider.is-static .trx-wcext-wt-template-track {
+  overflow-x: visible;
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-template-item {
+  position: relative;
+  flex: 0 0 calc( ( 100% - 12px * 2 ) / 3 );
+  scroll-snap-align: start;
+  box-sizing: border-box;
+  border: 2px solid #dcdcde;
+  border-radius: 4px;
+  padding: 4px;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.15s ease;
+  max-height: 21vh;
+  overflow: hidden;
+  /* Name floats over the (possibly clipped) preview, centred near the bottom. */
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-template-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-template-item .trx-wcext-wt-template-name {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  transform: translateX(-50%);
+  max-width: calc( 100% - 16px );
+  padding: 2px 8px;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 3px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #50575e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.15);
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-template-item:hover {
+  border-color: #8c8f94;
+}
+.trx-wcext-wt-template-slider .trx-wcext-wt-template-item.is-active {
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* Two-column rows that compact the popup height. */
+.trx-wcext-wt-modal-row {
+  display: flex;
+  gap: 16px;
+  /* Type : Title : Label — 1 : 2 : 2 (Label shown only for Size Guide / Custom Tab). */
+}
+.trx-wcext-wt-modal-row[hidden] {
+  display: none;
+}
+.trx-wcext-wt-modal-row > .trx-wcext-wt-modal-field {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.trx-wcext-wt-modal-row.trx-wcext-wt-modal-row-title-type .trx-wcext-wt-modal-field-type {
+  flex: 1 1 0;
+}
+.trx-wcext-wt-modal-row.trx-wcext-wt-modal-row-title-type .trx-wcext-wt-modal-field-title {
+  flex: 2 1 0;
+}
+.trx-wcext-wt-modal-row.trx-wcext-wt-modal-row-title-type .trx-wcext-wt-modal-field-label {
+  flex: 2 1 0;
+}
+.trx-wcext-wt-modal-row.trx-wcext-wt-modal-row-title-type .trx-wcext-wt-modal-field-label[hidden] {
+  display: none;
+}
+
+/* "Add the template's page settings" opt-in (shown once a template is picked). */
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-page-settings[hidden] {
+  display: none;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-page-settings .trx-wcext-wt-page-settings-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #50575e;
+  cursor: pointer;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-page-settings .trx-wcext-wt-page-settings-option input[type="checkbox"] {
+  margin: 0;
+}
+
+/* "How to apply styles" choice (V4 / Atomic templates only). */
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles > .description {
+  margin: 0 0 8px;
+  color: #646970;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-option input[type="radio"] {
+  margin-top: 2px;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-option .trx-wcext-wt-gs-text {
+  display: block;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-option .trx-wcext-wt-gs-label {
+  display: block;
+  font-weight: 600;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-option .trx-wcext-wt-gs-desc {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #646970;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-create {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -2px 0 0 24px;
+  padding: 8px 12px;
+  font-size: 12px;
+  color: #50575e;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-create[hidden] {
+  display: none;
+}
+.trx-wcext-wt-modal-field.trx-wcext-wt-modal-field-global-styles .trx-wcext-wt-gs-create input[type="checkbox"] {
+  margin: 0;
+}
+
+/*# sourceMappingURL=woo-template-admin.css.map */

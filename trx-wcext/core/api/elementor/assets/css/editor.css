@@ -1,0 +1,66 @@
+#elementor-panel-elements-wrapper .elementor-element .trx-wcext-elementor-widget-icon:after {
+  content: "TRX";
+  font-family: Roboto,Arial,Helvetica,Verdana,sans-serif;
+  font-size: 9px;
+  font-weight: bold;
+  padding: 0.2em 0.5em;
+  background-color: #873eff;
+  color: #fff;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+#elementor-panel-elements-wrapper .elementor-element:hover .trx-wcext-elementor-widget-icon:after {
+  background: #000;
+  color: #fff;
+}
+
+#elementor-panel-elements-wrapper .elementor-element .trx-wcext-elementor-widget-icon-compare:before {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 28px;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236d7882' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3v18M3 7h18M7 7l-3 7a3 3 0 0 0 6 0L7 7zm10 0l-3 7a3 3 0 0 0 6 0l-3-7zM6 21h12'/></svg>");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.trx-wcext-edit-template-wrapper {
+  text-align: right;
+}
+.trx-wcext-edit-template-wrapper .trx-wcext-edit-template-button:hover {
+  border: none;
+}
+
+.trx-wcext-rotate-45 {
+  transform: rotate(45deg);
+}
+
+.trx-wcext-rotate-90 {
+  transform: rotate(90deg);
+}
+
+.trx-wcext-rotate-135 {
+  transform: rotate(135deg);
+}
+
+.trx-wcext-rotate-180 {
+  transform: rotate(180deg);
+}
+
+.trx-wcext-rotate-225 {
+  transform: rotate(225deg);
+}
+
+.trx-wcext-rotate-270 {
+  transform: rotate(270deg);
+}
+
+.trx-wcext-rotate-315 {
+  transform: rotate(315deg);
+}
+
+/*# sourceMappingURL=editor.css.map */

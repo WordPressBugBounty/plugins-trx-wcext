@@ -1,0 +1,53 @@
+@charset "UTF-8";
+/**
+ * Product Filter: Brand — Widget Styles
+ *
+ * @since 1.0
+ */
+.trx-wcext-pf-brand .trx-wcext-pf-title {
+  margin-bottom: 15px;
+}
+.trx-wcext-pf-brand .trx-wcext-pf-item .trx-wcext-pf-brand-thumb {
+  flex-shrink: 0;
+}
+.trx-wcext-pf-brand .trx-wcext-pf-inline-items {
+  align-items: stretch;
+}
+.trx-wcext-pf-brand .trx-wcext-pf-inline-item {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  cursor: pointer;
+  text-align: center;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.trx-wcext-pf-brand .trx-wcext-pf-inline-item .trx-wcext-pf-brand-name {
+  line-height: 1.2;
+}
+.trx-wcext-pf-brand .trx-wcext-pf-inline-item .trx-wcext-pf-count {
+  font-size: 0.85em;
+}
+
+.trx-wcext-pf-brand-thumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+}
+.trx-wcext-pf-brand-thumb img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/*# sourceMappingURL=product-filter-brand-elementor.css.map */
